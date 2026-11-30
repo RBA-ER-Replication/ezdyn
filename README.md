@@ -1,4 +1,7 @@
 # ezdyn
+[Live demo](https://01a1b082-f2eb-61b6-a308-c4c2c0261a0c.share.connect.posit.cloud/) | 
+[Whitepaper](https://github.com/RBA-ER-Replication/ezdyn/blob/main/ezdyn.pdf?raw=true)
+
 `ezdyn` is an R package that aims to make policy analysis with (suites of) dynamic
 economic models frictionless. Applying techniques from the ‘sufficient-statistics policy analysis’ literature, `ezdyn` can:
 - complete analytical tasks across suites of models in a single line of code:
@@ -12,10 +15,9 @@ web browser.
 
 `ezdyn` works with models exported from Dynare or just a dataframe of impulse responses.
 
-Play with the
-[live demo](https://01a1b082-f2eb-61b6-a308-c4c2c0261a0c.share.connect.posit.cloud/). The
-[whitepaper](https://github.com/RBA-ER-Replication/ezdyn/blob/main/ezdyn.pdf?raw=true)
+The [whitepaper](https://github.com/RBA-ER-Replication/ezdyn/blob/main/ezdyn.pdf?raw=true)
 articulates what the package can do and contains full documentation (including a quickstart guide).
+
 
 ![The Optimal Policy tab. The baseline paths plotted are dummy data, making the results of the
 exercise meaningless and illustrative.](tools/dashboard_screenshot.png)
